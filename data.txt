@@ -1,0 +1,10 @@
+Host
+ep-old-mode-aq486t1a.c-8.us-east-1.aws.neon.tech
+Database
+neondb
+Role
+neondb_owner
+Password
+************
+Pooler host
+ep-old-mode-aq486t1a-pooler.c-8.us-east-1.aws.neon.tech
